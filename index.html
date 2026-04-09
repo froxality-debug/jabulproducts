@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JAbul</title>
+    <style>
+        body { background: #000000; color: #fff; font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+    font-weight: 700; 
+    text-align: center; 
+    margin: 0;
+    padding: 0; }
+        .tabs { display: flex; justify-content: space-around; margin-bottom: 20px; }
+        button { background: #333; color: white; border: none; padding: 10px; flex: 1; margin: 5px; border-radius: 8px; }
+        .content { display: none; padding: 20px; border: 1px solid #444; border-radius: 10px; margin: 10px; }
+        .active { display: block; }
+        .highlight { background: #555; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to JabulProducts</h1>
+    <div class="tabs">
+        <button onclick="openTab('os', this)" class="highlight">JabulOS</button>
+        <button onclick="openTab('browser', this)">JabulBrowser</button>
+        <button onclick="openTab('ai', this)">JabulAI</button>
+    </div>
+
+    <div id="os" class="content active">
+        <h3>JabulOS</h3>
+        <p>Operating System Built By froxy. Based on J.OS 2.0 Kernel.
+        
+        Inspired By AlanTech.</p>
+     <a href="jabulOS_BETA1.08_en-US.iso" download style="color: #0078d4; text-decoration: none;">
+        Download JabulOS Beta 1.08 (.iso)
+    </a>
+</div>
+
+    <div id="browser" class="content">
+        <h3>Jabul Browser</h3>
+        <p>Surf The Web With Zero Tracking. Based on chromium, Built on Electron. 
+        
+      Froxy, the founder of Jabul Products.</p>
+       <a href="https://drive.google.com/file/d/1BqG2Vv6NaZ6L2heuyKAzJxtYUBtCRpFk/view?usp=sharing" target="_blank" style="color: #0078d4; text-decoration: none;">
+        Download Jabul Browser
+    </a>
+</div>
+
+    <div id="ai" class="content">
+        <h3>Jabul AI</h3>
+        <p>Coming Soon 👀.</p>
+    </div>
+<div style="margin-top: 150vh; padding-bottom: 50px; opacity: 0.5; font-size: 12px;">
+    suck mah balls
+</div>
+
+    <script>
+        function openTab(id, btn) {
+            let items = document.querySelectorAll('.content');
+            let btns = document.querySelectorAll('button');
+            items.forEach(i => i.classList.remove('active'));
+            btns.forEach(b => b.classList.remove('highlight'));
+            document.getElementById(id).classList.add('active');
+            btn.classList.add('highlight');
+        } 
+    </script>
+</body>
+</html>
